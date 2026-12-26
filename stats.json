@@ -1,0 +1,36 @@
+{
+ "repo": "1200-thailand-apis-for-agents-by-agentpopulation",
+ "title": "Thailand API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 1240,
+ "unique_urls": 1240,
+ "services": 33,
+ "formats": {
+  "json": 724,
+  "geojson": 516
+ },
+ "categories": {
+  "Government & Open Data": 964,
+  "Navigation & Geo/Maps": 218,
+  "Hydrology & Oceans": 50,
+  "Environment": 8
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `TH` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Thailand_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 1240
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
